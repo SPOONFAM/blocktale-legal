@@ -16,13 +16,15 @@
 <p>In the <code>BlockTale-data</code> folder in your Windows user folder: your videos and story text, the connected account's ID and name (for TikTok, your open ID and display name), your captions and approvals, upload progress, and a history of posts with their links.</p>
 <h2>What is sent, and to whom</h2>
 <ul>
-<li>To TikTok, YouTube or Instagram, only the platform you pick and only after you approve: the video, its cover and its text. BlockTale also reads your account ID, name and upload status from that platform.</li>
+<li>To TikTok, YouTube or Instagram, only the platform you pick, after you approve (or automatically to YouTube and Instagram if you turn Autopilot on): the video, its cover and its text. BlockTale also reads your account ID, name and upload status from that platform.</li>
+<li>To Zernio (zernio.com), only if you connect it: for Instagram and TikTok it receives the video, cover, text and posting choices, publishes them, and holds those platform sign-ins. BlockTale keeps your Zernio API key in Windows Credential Manager and reads your account names, IDs and post status from it. See <a href="https://zernio.com/tos">Zernio's terms</a> and the privacy policy on its site.</li>
 <li>To the AI provider you choose (Claude by Anthropic, or Codex by OpenAI), under your own account: your story idea, earlier story titles and story text, so it can write scripts, titles and captions.</li>
 </ul>
 <p>BlockTale does not sell data, show ads or track you.</p>
 <h2>Deleting your data</h2>
 <ul>
 <li>Press <b>Disconnect</b> in the app. It revokes access where the platform allows it, deletes the stored tokens and cancels approvals. For YouTube it also deletes the video IDs and links it received.</li>
+<li>If you used Zernio, Disconnect also deletes its API key from your PC; remove the accounts and the key in Zernio's dashboard too.</li>
 <li>Delete the <code>BlockTale-data</code> folder to remove everything else.</li>
 <li>You can also remove access in <a href="https://myaccount.google.com/permissions">your Google account</a>, in Facebook's Business Integrations settings, and in TikTok under Security and permissions.</li>
 <li>Posts already published stay on the platform until you delete them there.</li>
